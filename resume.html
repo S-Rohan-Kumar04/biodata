@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Rahul Sharma</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rahul Sharma</h1>
+            <p class="subtitle">Email: rahul.sharma@example.com | Phone: +91 98765 43210</p>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="biodata.html">Bio-Data</a>
+        </nav>
+
+        <main>
+            <div class="action-bar no-print">
+                <button type="button" id="printBtn" class="btn">Print Resume</button>
+            </div>
+
+            <section>
+                <h2>Career Objective</h2>
+                <p>
+                    To secure a challenging position as a software developer where I can apply my
+                    programming skills, learn new technologies, and contribute to the organization's growth.
+                </p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                            <th>Percentage / CGPA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.E. (CSE)</td>
+                            <td>ABC Institute of Technology</td>
+                            <td>2024 - 2028</td>
+                            <td>8.5 CGPA</td>
+                        </tr>
+                        <tr>
+                            <td>12th (PUC / HSC)</td>
+                            <td>National Public School</td>
+                            <td>2024</td>
+                            <td>90%</td>
+                        </tr>
+                        <tr>
+                            <td>10th (SSLC / SSC)</td>
+                            <td>National Public School</td>
+                            <td>2022</td>
+                            <td>92%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h2>
+                    Technical Skills
+                    <button type="button" id="toggleSkillsBtn" class="btn-small no-print">Hide</button>
+                </h2>
+                <ul id="skillsList">
+                    <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript, jQuery, PHP</li>
+                    <li><strong>Programming Languages:</strong> C, C++, Java, Python</li>
+                    <li><strong>Database:</strong> MySQL</li>
+                    <li><strong>Tools:</strong> VS Code, Git</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Academic Projects</h2>
+                <ul>
+                    <li>
+                        <strong>Student Registration System:</strong> Built an online registration form using HTML, CSS, jQuery, and PHP.
+                    </li>
+                    <li>
+                        <strong>Personal Portfolio Website:</strong> Designed a multi-page static website for Resume and Bio-data.
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Strengths</h2>
+                <ul>
+                    <li>Good problem-solving skills</li>
+                    <li>Quick learner and adaptable</li>
+                    <li>Team player with good communication skills</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Rahul Sharma | Resume</p>
+        </footer>
+    </div>
+</body>
+</html>
