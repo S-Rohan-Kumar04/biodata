@@ -1,111 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume - S Rohan Kumar</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | S Rohan Kumar</title>
+<meta name="description" content="Portfolio of S Rohan Kumar, Computer Science student and aspiring software developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>S Rohan Kumar</h1>
-            <p class="subtitle">Email: rohankumar@gmail.com.com | Phone: +91 9876543210</p>
-        </header>
+<div class="progress" id="progress"></div>
+<header class="topbar no-print" id="topbar">
+  <a href="index.html" class="logo">Rohan<span>.dev</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="nav"><a href="index.html" class="active">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-Data</a><a href="contact.html" class="nav-cta">Contact</a></nav>
+</header>
+<main>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="resume.html" class="active">Resume</a>
-            <a href="biodata.html">Bio-Data</a>
-        </nav>
-
-        <main>
-            <div class="action-bar no-print">
-                <button type="button" id="printBtn" class="btn">Print Resume</button>
-            </div>
-
-            <section>
-                <h2>Career Objective</h2>
-                <p>
-                    To secure a challenging position as a software developer where I can apply my
-                    programming skills, learn new technologies, and contribute to the organization's growth.
-                </p>
-            </section>
-
-            <section>
-                <h2>Education</h2>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Qualification</th>
-                            <th>Institution</th>
-                            <th>Year</th>
-                            <th>Percentage / CGPA</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>B.E. (CSE)</td>
-                            <td>ABC Institute of Technology</td>
-                            <td>2024 - 2028</td>
-                            <td>9.4 CGPA</td>
-                        </tr>
-                        <tr>
-                            <td>12th (PUC)</td>
-                            <td>SCPUC</td>
-                            <td>2024</td>
-                            <td>97%</td>
-                        </tr>
-                        <tr>
-                            <td>10th (SSLC / SSC)</td>
-                            <td>Amara Jyothi Public School</td>
-                            <td>2022</td>
-                            <td>90%</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-
-            <section>
-                <h2>
-                    Technical Skills
-                    <button type="button" id="toggleSkillsBtn" class="btn-small no-print">Hide</button>
-                </h2>
-                <ul id="skillsList">
-                    <li><strong>Web Technologies:</strong> HTML5, CSS3, JavaScript, jQuery, PHP</li>
-                    <li><strong>Programming Languages:</strong> C, C++, Java, Python</li>
-                    <li><strong>Database:</strong> MySQL</li>
-                    <li><strong>Tools:</strong> VS Code, Git</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>Academic Projects</h2>
-                <ul>
-                    <li>
-                        <strong>Student Registration System:</strong> Built an online registration form using HTML, CSS, jQuery, and PHP.
-                    </li>
-                    <li>
-                        <strong>Personal Portfolio Website:</strong> Designed a multi-page static website for Resume and Bio-data.
-                    </li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>Strengths</h2>
-                <ul>
-                    <li>Good problem-solving skills</li>
-                    <li>Quick learner and adaptable</li>
-                    <li>Team player with good communication skills</li>
-                </ul>
-            </section>
-        </main>
-
-        <footer>
-            <p>&copy; 2026 S Rohan Kumar | Resume</p>
-        </footer>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hello">Hi, I'm</p>
+      <h1>S Rohan Kumar</h1>
+      <p class="role">I build <span id="typed"></span><span class="caret"></span></p>
+      <p class="lead">Fifth-semester Computer Science student who enjoys turning ideas into clean, working web applications.</p>
+      <div class="btn-row">
+        <a href="projects.html" class="btn">View my work</a>
+        <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:rohankumar@gmail.com">Email</a></li>
+      </ul>
     </div>
+    <div class="editor" aria-hidden="true">
+      <div class="editor-bar"><b></b><b></b><b></b><span>developer.js</span></div>
+      <pre id="code"></pre>
+    </div>
+  </div>
+</section><section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><strong data-count="9.4" data-dec="1">0</strong><span>Current CGPA</span></div>
+    <div class="stat reveal"><strong data-count="97" data-suffix="%">0</strong><span>PUC score</span></div>
+    <div class="stat reveal"><strong data-count="10" data-suffix="+">0</strong><span>Technologies used</span></div>
+    <div class="stat reveal"><strong data-count="5">0</strong><span>Projects built</span></div>
+  </div>
+</section><section class="sec"><div class="wrap narrow reveal"><h2>About me</h2><p>I'm a Computer Science and Engineering student at ABC Institute of Technology, Bengaluru. I like solving problems with code, from a clean front end to the database behind it.</p><a href="about.html" class="btn btn-ghost">Read more</a></div></section><section class="sec alt"><div class="wrap"><div class="head-row reveal"><h2>Featured projects</h2><a href="projects.html" class="btn btn-ghost">All projects</a></div><div class="proj-grid"><article class="proj reveal" data-t="web backend">
+        <h3>Student Registration System</h3>
+        <p>Online registration form with client-side validation and server-side storage.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>jQuery</span><span>PHP</span></div>
+        <a href="#" class="link">View project</a>
+      </article><article class="proj reveal" data-t="web">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive portfolio with animated sections, printable resume and bio-data.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>jQuery</span></div>
+        <a href="#" class="link">View project</a>
+      </article><article class="proj reveal" data-t="web backend">
+        <h3>Library Management System</h3>
+        <p>Manage books, members and issue records with search and due-date tracking.</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+        <a href="#" class="link">View project</a>
+      </article></div></div></section><section class="sec dark cta"><div class="wrap"><h2 class="reveal">Have a role or project in mind?</h2><p class="reveal">I'm open to internships and entry-level developer roles.</p><a href="contact.html" class="btn btn-light reveal">Contact me</a></div></section>
+</main>
+<footer class="no-print">
+  <p>&copy; 2026 S Rohan Kumar. Built with HTML, CSS and jQuery.</p>
+  <a href="#top" class="top">Back to top</a>
+</footer>
 </body>
 </html>
