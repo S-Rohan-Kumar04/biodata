@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | S Rohan Kumar</title>
+<meta name="description" content="Portfolio of S Rohan Kumar, Computer Science student and aspiring software developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar no-print" id="topbar">
+  <a href="index.html" class="logo">Rohan<span>.dev</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html" class="active">Projects</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-Data</a><a href="contact.html" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<section class="page-hero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Projects</p><h1>Projects</h1><p>Things I have built while learning.</p></div></section>
+<section class="sec" id="projects">
+  <div class="wrap">
+    
+    <div class="filters reveal">
+      <button class="chip active" data-f="all">All</button>
+      <button class="chip" data-f="web">Web</button>
+      <button class="chip" data-f="backend">Backend</button>
+      <button class="chip" data-f="python">Python</button>
+    </div>
+    <div class="proj-grid">
+      <article class="proj reveal" data-t="web backend">
+        <h3>Student Registration System</h3>
+        <p>Online registration form with client-side validation and server-side storage.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>jQuery</span><span>PHP</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="proj reveal" data-t="web">
+        <h3>Personal Portfolio Website</h3>
+        <p>Responsive portfolio with animated sections, printable resume and bio-data.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>jQuery</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="proj reveal" data-t="web backend">
+        <h3>Library Management System</h3>
+        <p>Manage books, members and issue records with search and due-date tracking.</p>
+        <div class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="proj reveal" data-t="python">
+        <h3>Expense Tracker CLI</h3>
+        <p>Command-line tool to log expenses and view monthly category summaries.</p>
+        <div class="tags"><span>Python</span><span>CSV</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="proj reveal" data-t="web">
+        <h3>Weather Dashboard</h3>
+        <p>Search any city and see live conditions fetched from a public weather API.</p>
+        <div class="tags"><span>JavaScript</span><span>REST API</span><span>CSS</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+      <article class="proj reveal" data-t="python backend">
+        <h3>Quiz Application</h3>
+        <p>Console quiz with scoring, timer and a stored leaderboard.</p>
+        <div class="tags"><span>Java</span><span>OOP</span></div>
+        <a href="#" class="link">View project</a>
+      </article>
+    </div>
+  </div>
+</section><section class="sec dark cta"><div class="wrap"><h2 class="reveal">Have a role or project in mind?</h2><p class="reveal">I'm open to internships and entry-level developer roles.</p><a href="contact.html" class="btn btn-light reveal">Contact me</a></div></section>
+</main>
+<footer class="no-print">
+  <p>&copy; 2026 S Rohan Kumar. Built with HTML, CSS and jQuery.</p>
+  <a href="#top" class="top">Back to top</a>
+</footer>
+</body>
+</html>
