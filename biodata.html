@@ -1,109 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Data - S Rohan Kumar</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bio-Data | S Rohan Kumar</title>
+<meta name="description" content="Portfolio of S Rohan Kumar, Computer Science student and aspiring software developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Bio-Data</h1>
-            <p class="subtitle">Personal Details &amp; Background</p>
-        </header>
-
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="resume.html">Resume</a>
-            <a href="biodata.html" class="active">Bio-Data</a>
-        </nav>
-
-        <main>
-            <div class="action-bar no-print">
-                <button type="button" id="printBtn" class="btn">Print Bio-Data</button>
-            </div>
-
-            <section>
-                <h2>Personal Information</h2>
-                <table class="biodata-table">
-                    <tbody>
-                        <tr>
-                            <th>Full Name</th>
-                            <td>S Rohan Kumar</td>
-                        </tr>
-                        <tr>
-                            <th>Father's Name</th>
-                            <td>Samba Murthy</td>
-                        </tr>
-                        <tr>
-                            <th>Mother's Name</th>
-                            <td>Suma V</td>
-                        </tr>
-                        <tr>
-                            <th>Date of Birth</th>
-                            <td>04 October 2005</td>
-                        </tr>
-                        <tr>
-                            <th>Gender</th>
-                            <td>Male</td>
-                        </tr>
-                        <tr>
-                            <th>Nationality</th>
-                            <td>Indian</td>
-                        </tr>
-                        <tr>
-                            <th>Marital Status</th>
-                            <td>Unmarried</td>
-                        </tr>
-                        <tr>
-                            <th>Languages Known</th>
-                            <td>English, Hindi, Kannada</td>
-                        </tr>
-                        <tr>
-                            <th>Hobbies</th>
-                            <td>Reading, Coding, Playing Cricket</td>
-                        </tr>
-                        <tr>
-                            <th>Contact Number</th>
-                            <td>+91 9876543210</td>
-                        </tr>
-                        <tr>
-                            <th>Email ID</th>
-                            <td>rohankumar@gmail.com</td>
-                        </tr>
-                        <tr>
-                            <th>Permanent Address</th>
-                            <td>#42, 3rd Cross, MG Road, Bengaluru - 560060</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </section>
-
-            <section>
-                <h2>Declaration</h2>
-                <p>
-                    I hereby declare that all the information furnished above is true and correct to the
-                    best of my knowledge and belief.
-                </p>
-                <div class="signature-row">
-                    <div>
-                        <p><strong>Place:</strong> Bengaluru</p>
-                        <p><strong>Date:</strong> 30/11/2026</p>
-                    </div>
-                    <div class="signature-right">
-                        <p><strong>Signature</strong></p>
-                        <p>(S Rohan Kumar)</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <p>&copy; 2026 S Rohan Kumar | Bio-Data</p>
-        </footer>
+<div class="progress" id="progress"></div>
+<header class="topbar no-print" id="topbar">
+  <a href="index.html" class="logo">Rohan<span>.dev</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="resume.html">Resume</a><a href="biodata.html" class="active">Bio-Data</a><a href="contact.html" class="nav-cta">Contact</a></nav>
+</header>
+<main>
+<section class="page-hero"><div class="wrap"><p class="crumb"><a href="index.html">Home</a> / Bio-Data</p><h1>Bio-Data</h1><p>Personal details and declaration.</p></div></section>
+<section class="sec" id="biodata">
+  <div class="wrap narrow">
+    <div class="head-row reveal"><h2>Personal information</h2><button class="btn btn-ghost no-print" data-print>Print bio-data</button></div>
+    <table class="reveal">
+      <tbody>
+        <tr><th>Full name</th><td>S Rohan Kumar</td></tr>
+        <tr><th>Father's name</th><td>Samba Murthy</td></tr>
+        <tr><th>Mother's name</th><td>Suma V</td></tr>
+        <tr><th>Date of birth</th><td>04 October 2005</td></tr>
+        <tr><th>Gender</th><td>Male</td></tr>
+        <tr><th>Nationality</th><td>Indian</td></tr>
+        <tr><th>Marital status</th><td>Unmarried</td></tr>
+        <tr><th>Languages known</th><td>English, Hindi, Kannada</td></tr>
+        <tr><th>Hobbies</th><td>Reading, coding, playing cricket</td></tr>
+        <tr><th>Contact number</th><td>+91 9876543210</td></tr>
+        <tr><th>Email</th><td>rohankumar@gmail.com</td></tr>
+        <tr><th>Permanent address</th><td>#42, 3rd Cross, MG Road, Bengaluru - 560060</td></tr>
+      </tbody>
+    </table>
+    <div class="decl reveal">
+      <p>I hereby declare that all the information furnished above is true and correct to the best of my knowledge and belief.</p>
+      <div class="sign"><div><p><strong>Place:</strong> Bengaluru</p><p><strong>Date:</strong> 30/11/2026</p></div><div class="right"><p><strong>Signature</strong></p><p>(S Rohan Kumar)</p></div></div>
     </div>
+  </div>
+</section>
+</main>
+<footer class="no-print">
+  <p>&copy; 2026 S Rohan Kumar. Built with HTML, CSS and jQuery.</p>
+  <a href="#top" class="top">Back to top</a>
+</footer>
 </body>
 </html>
