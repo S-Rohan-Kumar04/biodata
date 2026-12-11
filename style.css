@@ -188,3 +188,14 @@ footer p{margin:0;font-size:13px;color:#918477}
 .facts{grid-template-columns:repeat(2,1fr)}
 .sec .head-row h2{margin-bottom:28px}
 @media(max-width:700px){.facts{grid-template-columns:1fr}}
+/* resume additions */
+.tl ul{margin:0 0 12px 18px;list-style:disc}
+.tl li{font-size:14px;color:var(--soft);margin-bottom:4px}
+.tl li::marker{color:var(--accent)}
+.hl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 12px;text-align:center}
+.hl strong{display:block;font-size:26px;color:var(--ink);font-weight:800;letter-spacing:-.5px}
+.hl span{font-size:12px;color:var(--muted);font-weight:600}
+.res-bars{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+@media(max-width:700px){.hl-grid{grid-template-columns:repeat(2,1fr)}.res-bars{grid-template-columns:1fr}}
+@media print{.hl,.skill-group{break-inside:avoid}}
